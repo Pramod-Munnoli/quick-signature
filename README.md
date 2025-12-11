@@ -16,7 +16,7 @@ A simple, mobile-responsive web application for creating, saving, and retrieving
 
 ## 🚀 Demo
 
-🔗 **Live Demo:** [Click here](https://github.com/Pramod-Munnoli/quick-signature)
+🔗 **Live Demo:** [Click here](https://pramod-munnoli.github.io/quick-signature/)
 
 ---
 
